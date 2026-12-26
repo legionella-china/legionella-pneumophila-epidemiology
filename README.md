@@ -1,6 +1,6 @@
 # Analysis code: *Legionella pneumophila* epidemiology and genomics in China
 
-This repository contains the downstream analysis code for the manuscript **“Climate, urbanization and household infrastructure shape Legionnaires’ disease epidemiology in China”** submitted to *Nature Microbiology*.
+This repository contains the analysis code for the manuscript **“Climate, urbanization and household infrastructure shape Legionnaires’ disease epidemiology in China”**.
 
 The analyses combine city-level clinical tNGS positivity data, meteorological reanalysis data, socioeconomic and housing indicators, and publicly available *L. pneumophila* genomes.
 
