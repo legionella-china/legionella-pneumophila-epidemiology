@@ -4,7 +4,7 @@ This repository contains the downstream analysis code for the manuscript **“Cl
 
 The analyses combine city-level clinical tNGS positivity data, meteorological reanalysis data, socioeconomic and housing indicators, and publicly available *L. pneumophila* genomes.
 
-> **Privacy note:** No individual-level clinical data, raw surveillance tables, isolate-level metadata or generated outputs are included in this repository.
+> **Privacy note:** No individual-level clinical data or raw surveillance tables are included in this repository.
 
 ## Scope and provenance
 
