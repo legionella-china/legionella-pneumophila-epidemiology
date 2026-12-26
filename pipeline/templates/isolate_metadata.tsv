@@ -1,0 +1,290 @@
+assembly	strain_name	isolation_year	province	city	isolation_source	isolation_source_original	isolation_source_type
+GCA_001583655.1	SH003	2008	Shanghai	Shanghai	Cooling tower water	Cooling tower water	environment
+GCA_015968965.1	WX2011046	2010	Jiangsu	Wuxi	Cooling tower water	Cooling tower water	environment
+GCA_015968985.1	WD_9_1102a	2011	Beijing	Beijing	Spring water	Hot spring water	environment
+GCA_015969005.1	JNLH86	2009	Shandong	Jinan	Tap water	Tap water	environment
+GCA_015969015.1	WX2011029	2010	Jiangsu	Wuxi	Cooling tower water	Cooling tower water	environment
+GCA_015969045.1	SH095	2008	Shanghai	Shanghai	Cooling tower water	Cooling tower water	environment
+GCA_015969065.1	SZ026	2005	Guangdong	Shenzhen	Cooling tower water	Cooling tower water	environment
+GCA_015969085.1	SH135	2008	Shanghai	Shanghai	Cooling tower water	Cooling tower water	environment
+GCA_015969105.1	NX0702	2007	Ningxia	Yinchuan	Cooling tower water	Cooling tower water	environment
+GCA_015969115.1	JX1	2008	Jiangxi	Nanchang	Cooling tower water	Cooling tower water	environment
+GCA_015969125.1	ICDC-LP002	2012	Beijing	Beijing	Sputum	Human sputum	human
+GCA_015969135.1	Qin1	2008	Hebei	Qinhuangdao	Cooling tower water	Cooling tower water	environment
+GCA_015969145.1	SH003	2008	Shanghai	Shanghai	Cooling tower water	Cooling tower water	environment
+GCA_015969205.1	SZ099	2005	Guangdong	Shenzhen	Cooling tower water	Cooling tower water	environment
+GCA_015969225.1	SZ2012006	2012	Guangdong	Shenzhen	Spring water	Hot spring water	environment
+GCA_015969245.1	WD_4_1102b-36	2011	Beijing	Beijing	Spring water	Hot spring water	environment
+GCA_015969265.1	SZ069	2005	Guangdong	Shenzhen	Cooling tower water	Cooling tower water	environment
+GCA_015969345.1	WX2012012	2012	Jiangsu	Wuxi	Bronchoalveolar lavage fluid	Human alveolar washing liquid	human
+GCA_015969365.1	WX2011036	2010	Jiangsu	Wuxi	Cooling tower water	Cooling tower water	environment
+GCA_015969505.1	Yu237	2005	Chongqing	Chongqing	Cooling tower water	Cooling tower water	environment
+GCA_015969525.1	ZJ050052	2006	Zhejiang	Hangzhou	Cooling tower water	Cooling tower water	environment
+GCA_015969605.1	ICDC-LP001	2011	Beijing	Beijing	Bronchoalveolar lavage fluid	Human alveolar washing liquid	human
+GCA_015969745.1	Hu6	2008	Inner Mongolia	Hohhot	Cooling tower water	Cooling tower water	environment
+GCA_015970085.1	BJ7	2004	Beijing	Beijing	Condensate water	Domestic hot water	environment
+GCA_015970125.1	BJ-23	2006	Beijing	Beijing	Cooling tower water	Cooling tower water	environment
+GCA_015970165.1	BJ-9	2005	Beijing	Beijing	Cooling tower water	Cooling tower water	environment
+GCA_015970185.1	FS_10_1101a-3	2011	Beijing	Beijing	Spring water	Hot spring water	environment
+GCA_015970205.1	AH104	2006	Anhui	Hefei	Cooling tower water	Cooling tower water	environment
+GCA_015970245.1	FS_4_1103abu	2011	Beijing	Beijing	Spring water	Hot spring water	environment
+GCA_026018935.1	blood	2021	Beijing	Beijing	Blood	blood	human
+GCA_029916725.1	Corby	2022	Beijing	Beijing	Sputum	sputum	human
+GCA_035014325.1	xuxueBin	2008	Shanghai	Shanghai	Sputum	sputum	human
+GCA_035014365.1	wangzhilu	2000	Sichuan		Sputum	sputum	human
+GCA_035014385.1	sjz_017	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035014405.1	sjz_008	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035014425.1	shenzhen085	2005	Guangdong	Shenzhen	Cooling tower water	Cooling tower water	environment
+GCA_035014445.1	shanghai76	2008	Shanghai	Shanghai	Cooling tower water	Cooling tower water	environment
+GCA_035014475.1	shanghai239	2009	Shanghai	Shanghai	Cooling tower water	Cooling tower water	environment
+GCA_035014505.1	shanghai2	2008	Shanghai	Shanghai	Pipe water	pipe water	environment
+GCA_035014525.1	jiangxi6	2008	Jiangxi		Cooling tower water	Cooling tower water	environment
+GCA_035014535.1	jiangxi5	2008	Jiangxi		Cooling tower water	Cooling tower water	environment
+GCA_035014565.1	jiangxi4	2008	Jiangxi		Cooling tower water	Cooling tower water	environment
+GCA_035014585.1	jiangxi2	2008	Jiangxi		Cooling tower water	Cooling tower water	environment
+GCA_035014605.1	jiangxi3	2008	Jiangxi		Cooling tower water	Cooling tower water	environment
+GCA_035014625.1	ZJ050065	2006	Zhejiang		Cooling tower water	Cooling tower water	environment
+GCA_035014645.1	ZJ050068	2006	Zhejiang		Cooling tower water	Cooling tower water	environment
+GCA_035014665.1	Yu321	2005	Chongqing	Chongqing	Cooling tower water	Cooling tower water	environment
+GCA_035014685.1	XJ20140450	2014	Sichuan		Cooling tower water	Cooling tower	environment
+GCA_035014705.1	XJ20140457	2014	Sichuan		Cooling tower water	Cooling tower	environment
+GCA_035014725.1	XJ20140453	2014	Sichuan		Cooling tower water	Cooling tower	environment
+GCA_035014765.1	XJ20140375	2014	Sichuan		Spring water	Spring water	environment
+GCA_035014785.1	XJ20140360	2014	Sichuan		Spring water	Spring water	environment
+GCA_035014805.1	XJ20140376	2014	Sichuan		Spring water	Spring water	environment
+GCA_035014825.1	XJ20140347	2014	Sichuan		Spring water	Spring water	environment
+GCA_035014845.1	XJ20130044	2013	Sichuan		Cooling tower water	Cooling tower	environment
+GCA_035014865.1	XJ2011925	2011	Sichuan		Cooling tower water	Cooling tower water	environment
+GCA_035014885.1	XJ2007102	2007	Sichuan		Cooling tower water	Cooling tower water	environment
+GCA_035014905.1	XJ20111923	2011	Sichuan		Cooling tower water	Cooling tower water	environment
+GCA_035014925.1	XJ2007094	2007	Sichuan		Cooling tower water	Cooling tower	environment
+GCA_035014945.1	WXL10	2008	Jiangsu	Wuxi	Sputum	sputum	human
+GCA_035014955.1	WXL5	2008	Jiangsu	Wuxi	Sputum	sputum	human
+GCA_035014985.1	WX48	2010	Jiangsu	Wuxi	Cooling tower water	Cooling tower water	environment
+GCA_035015005.1	WX56	2010	Jiangsu	Wuxi	Cooling tower water	Cooling tower water	environment
+GCA_035015025.1	WX45	2010	Jiangsu	Wuxi	Cooling tower water	Cooling tower water	environment
+GCA_035015045.1	WX43	2010	Jiangsu	Wuxi	Cooling tower water	Cooling tower water	environment
+GCA_035015065.1	WX39	2010	Jiangsu	Wuxi	Cooling tower water	Cooling tower water	environment
+GCA_035015075.1	WX2011063	2009	Jiangsu	Wuxi	Cooling tower water	Cooling tower water	environment
+GCA_035015105.1	WX2011004	2009	Jiangsu	Wuxi	Cooling tower water	Cooling tower water	environment
+GCA_035015125.1	WGX	2008	Liaoning	Shenyang	Sputum	sputum	human
+GCA_035015145.1	SZ9	2012	Guangdong	Shenzhen	Spring water	Spring water	environment
+GCA_035015165.1	SZ2012013	2012	Guangdong	Shenzhen	Spring water	Spring water	environment
+GCA_035015185.1	SZ2012010	2012	Guangdong	Shenzhen	Spring water	Spring water	environment
+GCA_035015205.1	SZ2012003	2012	Guangdong	Shenzhen	Spring water	Spring water	environment
+GCA_035015225.1	SZ032	2005	Guangdong	Shenzhen	Cooling tower water	Cooling tower water	environment
+GCA_035015245.1	SZ143	2005	Guangdong	Shenzhen	Cooling tower water	Cooling tower water	environment
+GCA_035015265.1	SZ096	2005	Guangdong	Shenzhen	Cooling tower water	Cooling tower water	environment
+GCA_035015285.1	SH4	2008	Shanghai	Shanghai	Environment-unspecified	environment	environment
+GCA_035015305.1	SZ094	2005	Guangdong	Shenzhen	Cooling tower water	Cooling tower water	environment
+GCA_035015325.1	SH151	2009	Shanghai	Shanghai	Environment-unspecified	environment	environment
+GCA_035015345.1	SH150	2009	Shanghai	Shanghai	Cooling tower water	Cooling tower water	environment
+GCA_035015365.1	SH141	2009	Shanghai	Shanghai	Pipe water	pipe water	environment
+GCA_035015385.1	SH137	2009	Shanghai	Shanghai	Pipe water	pipe water	environment
+GCA_035015405.1	SH127	2008	Shanghai	Shanghai	Pipe water	pipe water	environment
+GCA_035015425.1	SH136	2009	Shanghai	Shanghai	Pipe water	pipe water	environment
+GCA_035015445.1	SH123	2008	Shanghai	Shanghai	Cooling tower water	Cooling tower water	environment
+GCA_035015465.1	SH132	2009	Shanghai	Shanghai	Pipe water	pipe water	environment
+GCA_035015485.1	SH120	2008	Shanghai	Shanghai	Pipe water	pipe water	environment
+GCA_035015505.1	SH110	2008	Shanghai	Shanghai	Pipe water	pipe water	environment
+GCA_035015525.1	SH079	2008	Shanghai	Shanghai	Pipe water	pipe water	environment
+GCA_035015545.1	SH074	2008	Shanghai	Shanghai	Pipe water	pipe water	environment
+GCA_035015565.1	SH055	2008	Shanghai	Shanghai	Pipe water	pipe water	environment
+GCA_035015585.1	SCT	2008	Sichuan		Sputum	sputum	human
+GCA_035015605.1	SH017	2008	Shanghai	Shanghai	Pipe water	pipe water	environment
+GCA_035015625.1	SH022	2008	Shanghai	Shanghai	Pipe water	pipe water	environment
+GCA_035015645.1	Qin5	2008	Hebei	Qinhuangdao	Cooling tower water	Cooling tower water	environment
+GCA_035015665.1	RCH	2008	Beijing	Beijing	Sputum	sputum	human
+GCA_035015685.1	NX0709	2008	Ningxia		Environment-unspecified	environment	environment
+GCA_035015705.1	NX0711	2008	Ningxia		Environment-unspecified	environment	environment
+GCA_035015725.1	NX0708	2008	Ningxia		Environment-unspecified	environment	environment
+GCA_035015745.1	NX0703	2008	Ningxia		Environment-unspecified	environment	environment
+GCA_035015775.1	NX0706	2008	Ningxia		Environment-unspecified	environment	environment
+GCA_035015805.1	LKH	2008	Beijing	Beijing	Bronchoalveolar lavage fluid	Lavage fluid	human
+GCA_035015825.1	LGY	2008	Beijing	Beijing	Sputum	sputum	human
+GCA_035015845.1	LGH	2012	Shanghai	Shanghai	Sputum	sputum	human
+GCA_035015865.1	JNSH38	2006	Shandong	Jinan	Pipe water	pipe water	environment
+GCA_035015875.1	JNWH22	2006	Shandong	Jinan	Pipe water	pipe water	environment
+GCA_035015905.1	JNNH51	2006	Shandong	Jinan	Pipe water	pipe water	environment
+GCA_035015925.1	JNNH69	2006	Shandong	Jinan	Pipe water	pipe water	environment
+GCA_035015945.1	JNNH72	2006	Shandong	Jinan	Pipe water	pipe water	environment
+GCA_035015965.1	JNLH12	2006	Shandong	Jinan	Cooling tower water	Cooling tower water	environment
+GCA_035015985.1	JNLQ63	2006	Shandong	Jinan	Pipe water	pipe water	environment
+GCA_035016005.1	JNLH53	2006	Shandong	Jinan	Cooling tower water	Cooling tower water	environment
+GCA_035016025.1	J60	2008	Zhejiang	Wenzhou	Cooling tower water	Cooling tower water	environment
+GCA_035016045.1	JNLH37	2006	Shandong	Jinan	Cooling tower water	Cooling tower water	environment
+GCA_035016065.1	J8	2008	Zhejiang	Wenzhou	Cooling tower water	Cooling tower water	environment
+GCA_035016085.1	J59	2008	Zhejiang	Wenzhou	Cooling tower water	Cooling tower water	environment
+GCA_035016105.1	J58	2008	Zhejiang	Wenzhou	Cooling tower water	Cooling tower water	environment
+GCA_035016125.1	J54	2008	Zhejiang	Wenzhou	Cooling tower water	Cooling tower water	environment
+GCA_035016145.1	J56	2008	Zhejiang	Wenzhou	Cooling tower water	Cooling tower water	environment
+GCA_035016165.1	J47	2008	Zhejiang	Wenzhou	Cooling tower water	Cooling tower water	environment
+GCA_035016185.1	J36	2008	Zhejiang	Wenzhou	Cooling tower water	Cooling tower water	environment
+GCA_035016205.1	J53	2008	Zhejiang	Wenzhou	Cooling tower water	Cooling tower water	environment
+GCA_035016225.1	J19	2008	Zhejiang	Wenzhou	Cooling tower water	Cooling tower water	environment
+GCA_035016245.1	J35	2008	Zhejiang	Wenzhou	Cooling tower water	Cooling tower water	environment
+GCA_035016265.1	H40062	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016285.1	H40057	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016305.1	GC82	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016325.1	GX3_5	2005	Guangxi		Cooling tower water	Cooling tower water	environment
+GCA_035016345.1	GC74	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016365.1	GC71	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016385.1	GC42	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016405.1	GC6	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016425.1	GC49	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016445.1	GC46	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016465.1	GC41	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016485.1	GC40	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016505.1	GC387	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016525.1	GC383	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016545.1	GC378	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016565.1	GC362	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016585.1	GC353	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016605.1	GC343	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016625.1	GC331	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016645.1	GC335	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016665.1	GC334	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016685.1	GC284	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016705.1	GC330	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016725.1	GC267	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016745.1	GC27	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016765.1	GC263	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016785.1	GC259	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016805.1	GC261	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016825.1	GC235	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016845.1	GC258	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016865.1	GC231	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016885.1	GC234	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016905.1	GC22	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035016925.1	GC21	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035017625.1	GC203	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035017665.1	GC200	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035017685.1	GC162	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035017725.1	GC16	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035017745.1	GC144	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035017765.1	GC156	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035017785.1	GC10	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035017805.1	GC139	2012	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035017825.1	GC1	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035017845.1	FS_3	2005	Beijing	Beijing	Spring water	Spring water	environment
+GCA_035017865.1	GC019A	2016	Sichuan		Cooling tower water	Cooling tower	environment
+GCA_035017885.1	FS_29	2005	Beijing	Beijing	Spring water	Spring water	environment
+GCA_035017905.1	FS_28	2005	Beijing	Beijing	Spring water	Spring water	environment
+GCA_035017925.1	FS_27	2005	Beijing	Beijing	Spring water	Spring water	environment
+GCA_035017945.1	FS_14	2005	Beijing	Beijing	Spring water	Spring water	environment
+GCA_035017965.1	FS_25	2005	Beijing	Beijing	Spring water	Spring water	environment
+GCA_035017985.1	CD_1	2005	Beijing	Beijing	Cooling tower water	Cooling tower water	environment
+GCA_035018005.1	CMG	2008	Shandong	Jinan	Sputum	sputum	human
+GCA_035018025.1	CD_2	2005	Beijing	Beijing	Cooling tower water	Cooling tower water	environment
+GCA_035018045.1	CD8	2010	Sichuan	Chengdu	Spring water	Spring water	environment
+GCA_035018065.1	CD2	2005	Beijing	Beijing	Cooling tower water	Cooling tower water	environment
+GCA_035018085.1	BJ_2	2002	Beijing	Beijing	Cooling tower water	Cooling tower water	environment
+GCA_035018105.1	CD11	2005	Beijing	Beijing	Cooling tower water	Cooling tower water	environment
+GCA_035018125.1	BJ_14	2005	Beijing	Beijing	Cooling tower water	Cooling tower water	environment
+GCA_035018145.1	BJ_26	2002	Beijing	Beijing	Cooling tower water	Cooling tower water	environment
+GCA_035018165.1	8931	1989	Sichuan		Sputum	sputum	human
+GCA_035018185.1	AH30	2006	Anhui		Cooling tower water	Cooling tower water	environment
+GCA_035018205.1	BJ_38	2006	Beijing	Beijing	Cooling tower water	Cooling tower water	environment
+GCA_035018225.1	50015	2010	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035018245.1	50019	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035018265.1	50006	2010	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035018285.1	40048	2010	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035018305.1	302hospital	2011	Beijing	Beijing	Sputum	sputum	human
+GCA_035018325.1	201100E_10016	2011	Hebei	Shijiazhuang	Cooling tower water	Cooling tower water	environment
+GCA_035018345.1	2009142	2009	Sichuan		Shower water	Shower water	environment
+GCA_035018365.1	2009040	2009	Sichuan		Cooling tower water	Cooling tower	environment
+GCA_035018385.1	2009029	2009	Sichuan		Cooling tower water	Cooling tower water	environment
+GCA_035018405.1	06HUAN9	2006	Ningxia		Condensate water	condensate water	environment
+GCA_035018425.1	2007106	2007	Sichuan		Cooling tower water	Cooling tower	environment
+GCA_035018445.1	06HUAN18	2006	Ningxia		Condensate water	condensate water	environment
+GCA_035018465.1	50079	2006	Zhejiang		Cooling tower water	Cooling tower water	environment
+GCA_035018485.1	06HUAN13	2006	Ningxia		Condensate water	condensate water	environment
+GCA_056836845.1	NBCDCLP88	2016	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056836865.1	NBCDCLP87	2016	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056836885.1	NBCDCLP86	2016	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056836905.1	NBCDCLP85	2016	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056836925.1	NBCDCLP84	2016	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056836945.1	NBCDCLP82	2016	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056836965.1	NBCDCLP81	2016	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056836985.1	NBCDCLP70	2015	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837005.1	NBCDCLP77	2015	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837025.1	NBCDCLP69	2015	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837045.1	NBCDCLP68	2014	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837065.1	NBCDCLP67	2014	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837085.1	NBCDCLP66	2014	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837105.1	NBCDCLP62	2014	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837125.1	NBCDCLP65	2014	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837145.1	NBCDCLP61	2014	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837165.1	NBCDCLP60	2014	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837185.1	NBCDCLP59	2013	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837205.1	NBCDCLP58	2013	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837225.1	NBCDCLP57	2013	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837245.1	NBCDCLP55	2013	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837265.1	NBCDCLP54	2013	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837285.1	NBCDCLP51	2013	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837305.1	NBCDCLP53	2013	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837325.1	NBCDCLP50	2006	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837345.1	NBCDCLP49	2006	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837365.1	NBCDCLP48	2006	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837385.1	NBCDCLP46	2006	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837405.1	NBCDCLP47	2006	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837425.1	NBCDCLP40	2006	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056837475.1	NBCDCLP39	2006	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841245.1	NBCDCLP38	2006	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841265.1	NBCDCLP32	2006	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841285.1	NBCDCLP33	2006	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841305.1	NBCDCLP34	2006	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841325.1	NBCDCLP29	2006	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841345.1	NBCDCLP30	2006	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841365.1	NBCDCLP28	2006	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841385.1	NBCDCLP24	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841405.1	NBCDCLP25	2006	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841425.1	NBCDCLP26	2006	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841445.1	NBCDCLP22	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841465.1	NBCDCLP21	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841485.1	NBCDCLP23	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841505.1	NBCDCLP18	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841525.1	NBCDCLP20	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841545.1	NBCDCLP19	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841565.1	NBCDCLP13	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841585.1	NBCDCLP11	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841605.1	NBCDCLP14	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841625.1	NBCDCLP09	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841645.1	NBCDCLP10	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841665.1	NBCDCLP08	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841685.1	NBCDCLP05	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841705.1	NBCDCLP03	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841725.1	NBCDCLP06	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841745.1	NBCDCLP02	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_056841765.1	NBCDCLP01	2005	Zhejiang	Ningbo	Cooling tower water	from cooling systems of centralized air	environment
+GCA_001582145.1	JNLH86	2009	Shandong	Jinan	Tap water	Tap water	environment
+GCA_001582235.1	BJ-23	2006	Beijing	Beijing	Cooling tower water	Cooling tower water	environment
+GCA_001582245.1	JX1	2008	Jiangxi	Nanchang	Cooling tower water	Cooling tower water	environment
+GCA_001582295.1	SZ099	2005	Guangdong	Shenzhen	Cooling tower water	Cooling tower water	environment
+GCA_001582315.1	ICDC-LP002	2012	Beijing	Beijing	Sputum	sputum	human
+GCA_001582325.1	Qin1	2008	Hebei	Qinhuangdao	Cooling tower water	Cooling tower water	environment
+GCA_001582375.1	Sctan	2005	Sichuan	Chengdu	Sputum	sputum	human
+GCA_001582385.1	SH135	2008	Shanghai	Shanghai	Cooling tower water	Cooling tower water	environment
+GCA_001582395.1	ZJ050052	2006	Zhejiang	Hangzhou	Cooling tower water	Cooling tower water	environment
+GCA_001582405.1	FS_10_1101a-3	2011	Beijing	Beijing	Spring water	Hot spring water	environment
+GCA_001582455.1	WD_9_1102a	2011	Beijing	Beijing	Spring water	Hot spring water	environment
+GCA_001582465.1	SH095	2008	Shanghai	Shanghai	Cooling tower water	Cooling tower water	environment
+GCA_001582485.1	WD_4_1102a	2011	Beijing	Beijing	Spring water	Hot spring water	environment
+GCA_001582535.1	SZ069	2005	Guangdong	Shenzhen	Cooling tower water	Cooling tower water	environment
+GCA_001582555.1	TL-12	2005	Beijing	Beijing	Spring water	Hot spring water	environment
+GCA_001582615.1	AH104	2006	Anhui	Hefei	Cooling tower water	Cooling tower water	environment
+GCA_001582625.1	FS_4_1103abu	2011	Beijing	Beijing	Spring water	Hot spring water	environment
+GCA_001582635.1	WX2011046	2010	Jiangsu	Wuxi	Cooling tower water	Cooling tower water	environment
+GCA_001582645.1	WD_4_1102b-36	2011	Beijing	Beijing	Spring water	Hot spring water	environment
+GCA_001582715.1	NX0702	2007	Ningxia	Yinchuan	Cooling tower water	Cooling tower water	environment
+GCA_001582735.1	BJ7	2004	Beijing	Beijing	Domestic hot water	Domestic hot water	environment
+GCA_001582775.1	WX2011036	2010	Jiangsu	Wuxi	Cooling tower water	Cooling tower water	environment
+GCA_001582785.1	BJ-9	2005	Beijing	Beijing	Cooling tower water	Cooling tower water	environment
+GCA_001582795.1	WX2012012	2012	Jiangsu	Wuxi	Bronchoalveolar lavage fluid	alveolar washing liquid	human
+GCA_001582855.1	SZ059	2005	Guangdong	Shenzhen	Cooling tower water	Cooling tower water	environment
+GCA_001582865.1	SH202	2008	Shanghai	Shanghai	Cooling tower water	Cooling tower water	environment
+GCA_001583565.1	WX2011029	2010	Jiangsu	Wuxi	Cooling tower water	Cooling tower water	environment
+GCA_001583575.1	SZ2012006	2012	Guangdong	Shenzhen	Spring water	Hot spring water	environment
+GCA_001583585.1	Yu237	2005	Chongqing	Chongqing	Cooling tower water	Cooling tower water	environment
+GCA_001583645.1	SZ026	2005	Guangdong	Shenzhen	Cooling tower water	Cooling tower water	environment
+GCA_056315925.1	RuianLP-01	2024	Zhejiang	Wenzhou	Unspecified		unspecified

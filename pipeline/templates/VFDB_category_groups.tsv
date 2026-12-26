@@ -1,0 +1,32 @@
+# Map the 27 VFDB virulence-factor classes (VF IDs) to the 10 functional groups.
+# Source: virulence-factor classification used in the study (27 VF classes, 10 groups).
+# 11_summarize_vfdb.R extracts the VF ID from the BLAST subject title, e.g.
+# [Dot/Icm (VF0156) - Effector delivery system (VFC0086)].
+vf_id	category	functional_group
+VF0153	Mip	post-translational modification
+VF0154	Lsp T2SS	effector delivery system
+VF0155	Type IV pili	adherence
+VF0156	Dot/Icm	effector delivery system
+VF0157	Flagella	motility
+VF0159	Hsp60	adherence
+VF0160	FeoAB	nutritional/metabolic factor
+VF0161	MOMP	adherence
+VF0162	PmiA	others
+VF0163	Enh loci	others
+VF0165	LigA	effector delivery system
+VF0166	RpoS	regulation
+VF0167	GspA	stress survival
+VF0168	KatAB	stress survival
+VF0169	SodB	stress survival
+VF0170	SodC	stress survival
+VF0171	LPS	immune modulation
+VF0259	RtxA	exotoxin
+VF0260	RelA	regulation
+VF0261	CsrA	regulation
+VF0262	LetA/S	regulation
+VF0290	FrgA	nutritional/metabolic factor
+VF0291	Legiobactin	nutritional/metabolic factor
+VF0292	CcmC	nutritional/metabolic factor
+VF0293	IraAB	nutritional/metabolic factor
+VF0337	Pht	nutritional/metabolic factor
+VF0798	Dot/Icm T4SS secreted effectors	effector delivery system
